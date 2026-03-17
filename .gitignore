@@ -1,0 +1,7 @@
+venv/
+env/
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+algoritmoGenetico
